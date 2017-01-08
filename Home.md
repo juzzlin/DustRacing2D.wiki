@@ -15,7 +15,7 @@ The fullscreen mode is usually much faster than the windowed mode.
 
 ### Development
 
-Dust Racing 2D is currently being developed on Ubuntu. Building the project on Windows with the (sound) dependencies is a bit annoying, so the Windows builds and installers are also compiled on Ubuntu 14.04 LTS with the aid of MXE. The resulting Windows builds are completely statically linked. This works great and is super-easy as also the NSIS installer can be created on Ubuntu.
+Dust Racing 2D is currently being developed on Ubuntu. Building the project on Windows with the (sound) dependencies is a bit annoying, so the Windows builds and installers are also compiled on Ubuntu 16.04 LTS with the aid of MXE (http://mxe.cc). The resulting Windows builds are completely statically linked. This works great and is super-easy as also the NSIS installer can be created on Ubuntu.
 
 ### Building
 
@@ -27,7 +27,7 @@ $ ./configure
 $ make
 $ ./dustrac-game
 
-The configure script is just a wrapper for CMake. You can also open the top-level CMakeList.txt in QtCreator. For MXE builds there are separate .pro-files. They can be also used for Linux and they assume Qt5.
+The configure script is just a wrapper for CMake. You can also open the top-level CMakeLists.txt in QtCreator. For MXE builds there are separate .pro-files. They can be also used for Linux and they assume Qt5.
 
 The project compiles without modifications at least with GCC, MinGW and Clang. Building the project with MS Visual C++ is also possible and it works, but there's currently no packaging or deployment configuration for it.
 
