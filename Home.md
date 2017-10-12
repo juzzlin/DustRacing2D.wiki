@@ -24,7 +24,9 @@ Please refer to INSTALL document in the sources for detailed build instructions.
 Basically on Linux you just:
 
 $ ./configure
+
 $ make
+
 $ ./dustrac-game
 
 The configure script is just a wrapper for CMake. You can also open the top-level CMakeLists.txt in QtCreator. For MXE builds there are separate .pro-files. They can be also used for Linux and they assume Qt5.
