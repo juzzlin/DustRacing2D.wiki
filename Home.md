@@ -21,16 +21,6 @@ Dust Racing 2D is currently being developed on Ubuntu. Building the project on W
 
 Please refer to INSTALL document in the sources for detailed build instructions.
 
-Basically on Linux you just:
-
-$ ./configure
-
-$ make
-
-$ ./dustrac-game
-
-The configure script is just a wrapper for CMake. You can also open the top-level CMakeLists.txt in QtCreator. For MXE builds there are separate .pro-files. They can be also used for Linux and they assume Qt5.
-
 The project compiles without modifications at least with GCC, MinGW and Clang. Building the project with MS Visual C++ is also possible and it works, but there's currently no packaging or deployment configuration for it.
 
 ### Contribution
